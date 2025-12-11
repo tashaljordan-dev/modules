@@ -1,5 +1,8 @@
+const path = require("path");
+const fileHandler = require("./fileHandler");
+const taskManager = require("./taskManager");
 
-
+const filePath = path.join(__dirname, "tasks.json");
 
 
 // 1. Load existing tasks
